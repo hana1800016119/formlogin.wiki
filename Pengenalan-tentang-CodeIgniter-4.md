@@ -1,0 +1,6 @@
+Codeigniter 4 mendukung PHP versi 7.2+. Selain itu, Codeigniter 4 juga tidak dapat dijalankan jika web server Anda tidak mengaktifkan intl extention, php-json, php-mbstring, php-mysqlnd, dan php-xml. Anda dapat mengeceknya di phpinfo, jika salah satu extention tersebut tidak aktif (disabled), silahkan aktifkan pada file php.ini.
+Jika Anda menggunakan XAMPP, file php.ini terdapat pada folder:
+**C:/xampp/php**
+Sedangkan jika Anda menggunakan WampServer, file php.ini terdapat pada folder:
+**C:/wamp64/bin/php/php7.4.3**
+Pada tutorial ini saya menggunakan XAMPP. Codeigniter 4 tidak memiliki file “index.php” pada root project, dan file “index.php” dipindahkan ke folder “public” dengan alasan keamanan. Codeigniter 4 memudahkan web developer dengan penulisan kode program yang lebih singkat dan memberikan kemudahan dalam melacak error melalui mode “development”. Tidak hanya itu, Codeigniter 4 juga memudahkan web developer untuk membuat RESTful API, yang dimana dibutuhkan library tambahan untuk membuat RESTful API pada Codeigniter 3.
