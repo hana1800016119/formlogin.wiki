@@ -24,7 +24,7 @@ Kemudian extract file dan simpan file didalam folder **_xampp/sistem-login/publi
 ![image](https://user-images.githubusercontent.com/62321033/87052094-9b693600-c22a-11ea-95ae-d81ced5ad087.png)
 Jangan lupa untuk menghapus tanda pagar (#), karena line yang diawali tanda # berarti di comment, sehingga tidak akan terbaca di aplikasi.
 
-8. Kemudian membuat folder baru di**_app/views_** dengan nama template, kemudian membuat 3 file baru untuk `content, footer, wrapper dan header.` 
+8. Kemudian membuat folder baru di**_app/views_** dengan nama template, kemudian membuat 4 file baru untuk `content, footer, wrapper dan header.` 
 ![image](https://user-images.githubusercontent.com/62321033/87062344-24866a00-c237-11ea-8086-c2d57e20edd0.png)
 ![image](https://user-images.githubusercontent.com/62321033/87062399-35cf7680-c237-11ea-9405-bf97d84978e7.png)
 ![image](https://user-images.githubusercontent.com/62321033/87062432-3f58de80-c237-11ea-9456-0e4efd5cd5fb.png)
