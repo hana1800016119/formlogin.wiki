@@ -40,4 +40,21 @@ Lalu membuat 2 file baru didalam **_app/views_** untuk `login dan registrasi.`
 10. Buka **_app/Config/Routes.php** untuk mengakses sebuah halaman website yang ingin kita tuju.
 ![image](https://user-images.githubusercontent.com/62321033/87066183-52ba7880-c23c-11ea-819c-2c0e729caf78.png)
 
-11. 
+11. Kemudian membuat file baru di **_app/Models_** dengan nama M_user.php untuk bekerja dengan informasi yang ada pada / dalam database. 
+![image](https://user-images.githubusercontent.com/62321033/87113981-ac9d5b80-c299-11ea-8381-802da823e3b0.png)
+
+12. Kemudian membuat method _regis_ didalam _Controllers/user.php_ agar semua form nya bisa berfungsi. Dengan sebelumnya kita input terlebih dahulu file model kedalam file user.
+![image](https://user-images.githubusercontent.com/62321033/87114770-9bede500-c29b-11ea-8cdc-e8f6ca550d0f.png)
+Selanjutnya kita membuat pesan _setFlashdata_ untuk memberitahu bahwa kita sudah berhasil registrasi.
+![image](https://user-images.githubusercontent.com/62321033/87114827-c6d83900-c29b-11ea-863c-b7693af00268.png)
+
+13. Selanjutnya kita ambil pesannya dan masukan ke _views/login.php_
+![image](https://user-images.githubusercontent.com/62321033/87119373-00af3c80-c2a8-11ea-85e0-0ddfcd27bf20.png)
+Kita cek di _`http://localhost/sistem-login/public/user`_ apakah sudah berhasil atau belum. Jika sudah berhasil maka akan menampilkan seperti ini.
+![image](https://user-images.githubusercontent.com/62321033/87120403-80d6a180-c2aa-11ea-92ff-71040292c74e.png)
+
+14. Selanjutnya kita lakukan validasi utnuk form login apabila email / password salah akan ada pesan bahwa login gagal. 
+![image](https://user-images.githubusercontent.com/62321033/87122036-440ca980-c2ae-11ea-94d1-d502485d3999.png)
+
+Lalu, sesuaikan database dengan projek yang kita buat dengan koneksi.php.
+![image](https://user-images.githubusercontent.com/62321033/87122068-51c22f00-c2ae-11ea-8111-907b57cc24f6.png)
